@@ -1,0 +1,235 @@
+/* Global shared styles extracted from multiple pages to centralize presentation */
+/* Header and hero visibility */
+#fh5co-header { position: fixed; top: 0; left: 0; right: 0; z-index: 1000000; background: transparent; }
+.fh5co-main-nav ul { display: flex; justify-content: center; gap: 12px; margin: 0; padding: 0; list-style: none; }
+.fh5co-main-nav ul li a { color: #fff; text-shadow: 0 2px 8px rgba(0,0,0,0.8); }
+.fh5co-hero .overlay, .fh5co-parallax .overlay { z-index: 1000; }
+html, body { height: 100%; margin: 0; padding: 0; }
+.top-row { position: absolute; top: 0; left: 0; right: 0; z-index: 999998; background: transparent; }
+.fh5co-hero { min-height: 100vh; background-size: cover; background-position: center top; background-repeat: no-repeat; margin: 0; padding: 0; }
+.fh5co-hero > .overlay { background: rgba(0,0,0,0.25); }
+.fh5co-hero .fh5co-intro, .fh5co-hero h1, .fh5co-hero p { color: #fff; z-index: 2000; text-shadow: 0 2px 6px rgba(0,0,0,0.6); }
+
+/* Mobile navigation panel - Botón hamburguesa y panel */
+.minimal-nav-btn { 
+  display: none; 
+}
+
+/* Estilos para el panel móvil (siempre presente, solo visible cuando se activa) */
+.mobile-nav-panel {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: auto;
+  min-width: 100vw;
+  max-width: 100vw;
+  background: #111 !important;
+  z-index: 1000002;
+  flex-direction: column;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 80px 20px 20px 20px;
+  border-radius: 0 0 14px 14px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.18);
+}
+
+.mobile-nav-panel.show { 
+  display: flex !important; 
+}
+
+.mobile-nav-panel a { 
+  color: #fff !important; 
+  font-size: 1.25rem; 
+  font-weight: 400; 
+  text-align: center; 
+  text-decoration: none; 
+  padding: 14px 0; 
+  width: 100%; 
+  background: none; 
+  margin: 0;
+  transition: background 0.2s;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.mobile-nav-panel a:last-of-type { 
+  border-bottom: none; 
+}
+
+.mobile-nav-panel a:hover { 
+  background: rgba(255,255,255,0.1); 
+}
+
+.mobile-nav-close { 
+  display: flex; 
+  justify-content: center; 
+  align-items: center; 
+  width: 44px; 
+  height: 44px; 
+  background: #fff; 
+  color: #111; 
+  border-radius: 50%; 
+  font-size: 1.5em; 
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  cursor: pointer;
+  border: none;
+  transition: transform 0.2s;
+}
+
+.mobile-nav-close:hover {
+  transform: rotate(90deg);
+}
+
+/* Mobile styles - Mostrar botón hamburguesa en móvil */
+@media screen and (max-width: 768px) {
+  .minimal-nav-btn { 
+    display: flex !important; 
+    position: fixed; 
+    top: 16px; 
+    right: 18px; 
+    z-index: 10001; 
+    width: 44px; 
+    height: 44px; 
+    border-radius: 50%; 
+    background: rgba(0,0,0,0.85); 
+    color: #fff; 
+    border: none; 
+    align-items: center; 
+    justify-content: center; 
+    font-size: 28px; 
+    box-shadow: 0 2px 8px rgba(0,0,0,0.18); 
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+  }
+  
+  .minimal-nav-btn:hover {
+    background: rgba(0,0,0,0.95);
+    transform: scale(1.05);
+  }
+  
+  .minimal-nav-btn span span { 
+    background: #fff !important; 
+  }
+  
+  /* Ocultar navegación desktop en móvil */
+  #fh5co-header .fh5co-main-nav > .collapse {
+    display: none !important;
+  }
+}
+
+/* Underline behaviour for desktop nav using inner span */
+.fh5co-main-nav ul li a { position: relative; display: inline-block; }
+.fh5co-main-nav ul li a span { display: inline-block; padding-bottom: 3px; border-bottom: 2px solid transparent; transition: border-color 0.18s ease; }
+.fh5co-main-nav ul li a:hover span, .fh5co-main-nav ul li.fh5co-active a span { border-bottom-color: #fff; }
+
+/* Mobile panel underline for links without span */
+.mobile-nav-panel a { position: relative; padding-bottom: 6px; }
+.mobile-nav-panel a::after { content: ""; position: absolute; left: 8%; right: 8%; bottom: 4px; height: 2px; background: #fff; transform: scaleX(0); transform-origin: left center; transition: transform 0.18s ease; }
+.mobile-nav-panel a:hover::after, .mobile-nav-panel a:focus::after { transform: scaleX(1); }
+
+/* Language selector - Posición fija y consistente en todas las páginas */
+.language-selector { 
+  position: fixed; 
+  top: 70px; 
+  left: 16px; 
+  z-index: 1000002; 
+  display: flex; 
+  gap: 8px; 
+  background: rgba(255,255,255,0.12); 
+  border-radius: 18px; 
+  padding: 4px 8px; 
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08); 
+  transition: background 0.2s;
+}
+.language-selector .lang-btn { 
+  background: none; 
+  border: none; 
+  font-size: 1.6em; 
+  cursor: pointer; 
+  padding: 2px 4px; 
+  border-radius: 50%; 
+  transition: background 0.2s, transform 0.2s;
+}
+.language-selector .lang-btn:hover {
+  transform: scale(1.05);
+}
+.language-selector .lang-btn.selected { 
+  background: #fff; 
+  box-shadow: 0 2px 8px rgba(0,0,0,0.12); 
+}
+
+/* Mobile adjustments - selector en la parte inferior centrado */
+@media screen and (max-width: 768px) { 
+  .language-selector { 
+    position: fixed;
+    top: auto; 
+    bottom: 16px; 
+    left: 50%; 
+    transform: translateX(-50%); 
+    background: rgba(0,0,0,0.85); 
+    padding: 6px 12px; 
+    border-radius: 22px; 
+    gap: 12px; 
+    box-shadow: 0 2px 16px rgba(0,0,0,0.18);
+  } 
+  .language-selector .lang-btn { 
+    font-size: 2em; 
+    color: #fff; 
+    background: none;
+  } 
+  .language-selector .lang-btn.selected { 
+    background: #fff; 
+    color: #222; 
+  } 
+}
+
+/* Small helpers */
+.info-box { background: #e7f3ff; border-left: 4px solid #007bff; padding: 15px; margin: 20px 0; }
+.warning-box { background: #fff3cd; border-left: 4px solid #ffc107; padding: 15px; margin: 20px 0; }
+.cta-button { display: inline-block; background: #007bff; color: white; padding: 12px 24px; border-radius: 25px; text-decoration: none; margin: 10px 10px 10px 0; }
+.cta-button.secondary { background: #6c757d; }
+
+/* --- Hide header on scroll (global desktop behavior) --- */
+#fh5co-header {
+  transition: transform 220ms ease, opacity 220ms ease;
+  will-change: transform, opacity;
+  z-index: 1000000;
+}
+#fh5co-header.header-hidden {
+  transform: translateY(-110%);
+  opacity: 0;
+  pointer-events: none;
+}
+/* Keep minimal-nav button usable when header hidden (desktop & mobile) */
+#fh5co-header.header-hidden .minimal-nav-btn {
+  pointer-events: auto;
+  opacity: 1;
+  transform: none;
+  position: fixed;
+  top: 16px;
+  right: 18px;
+  z-index: 1000002;
+}
+
+/* Ensure anchored targets don't end up hidden under sticky header */
+:target { scroll-margin-top: 120px; }
+
+@media (min-width: 992px) {
+  /* Transición para la navegación principal y ocultación cuando el header está colapsado */
+  #fh5co-header .fh5co-main-nav {
+    transition: opacity 220ms ease, transform 220ms ease;
+    will-change: opacity, transform;
+  }
+  #fh5co-header.header-hidden .fh5co-main-nav {
+    opacity: 0;
+    transform: translateY(-8px);
+    pointer-events: none;
+  }
+  /* Evitar que el espacio reservado por la navegación empuje el contenido cuando esté oculta */
+  #fh5co-header.header-hidden {
+    margin-bottom: 0;
+  }
+}

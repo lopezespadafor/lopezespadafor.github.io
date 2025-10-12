@@ -1,0 +1,1006 @@
+<!DOCTYPE html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9"> <![endif]-->
+<!--[if gt IE 8]><!--> <html class="no-js"> <!--<![endif]-->
+        <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title>Generador de Letras de Cambio - López-Espadafor & Asociados</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="description" content="Generador profesional de letras de cambio. Rellena los datos y obtén un documento listo para firmar e imprimir. Asesoramiento legal disponible." />
+        <meta name="keywords" content="letra de cambio, generador, herramienta, asesoría fiscal, López Espadafor" />
+        <meta name="author" content="López Espadafor & Asociados" />
+
+        <!-- Facebook and Twitter integration -->
+        <meta property="og:title" content="Generador de Letras de Cambio - López-Espadafor & Asociados" />
+        <meta property="og:image" content="images/ChatGPT%20Image%2012%20oct%202025%2C%2012_42_29.png" />
+        <meta property="og:image:alt" content="López-Espadafor & Asociados — Generador de Letras de Cambio" />
+        <meta property="og:url" content="/letras-de-cambio.html" />
+        <meta property="og:site_name" content="López-Espadafor & Asociados" />
+        <meta property="og:description" content="Generador profesional de letras de cambio. Rellena los datos y obtén un documento listo para firmar e imprimir." />
+        <meta name="twitter:card" content="summary" />
+        <meta name="twitter:site" content="@lopezespadafor" />
+        <meta name="twitter:title" content="Generador de Letras de Cambio - López-Espadafor & Asociados" />
+        <meta name="twitter:description" content="Generador profesional de letras de cambio. Rellena los datos y obtén un documento listo para firmar e imprimir." />
+        <meta name="twitter:image" content="images/ChatGPT%20Image%2012%20oct%202025%2C%2012_42_29.png" />
+
+        <!-- Place favicon.ico and apple-touch-icon.png in the root directory -->
+        <link rel="icon" type="image/png" href="images/ChatGPT%20Image%2012%20oct%202025%2C%2012_42_29.png">
+        <link rel="apple-touch-icon" href="images/ChatGPT%20Image%2012%20oct%202025%2C%2012_42_29.png">
+
+        <link href='https://fonts.googleapis.com/css?family=Work+Sans:400,300,600,400italic,700' rel='stylesheet' type='text/css'>
+        
+        <!-- Animate.css -->
+        <link rel="stylesheet" href="css/animate.css">
+        
+        <!-- Magnific Popup -->
+        <link rel="stylesheet" href="css/magnific-popup.css">
+        <!-- Bootstrap  -->
+        <link rel="stylesheet" href="css/bootstrap.css">
+        <!-- Icomoon Icon Fonts-->
+        <link rel="stylesheet" href="css/icomoon.css">
+        <!-- Theme style  -->
+        <link rel="stylesheet" href="css/style.css">
+        <!-- Global custom styles -->
+        <link rel="stylesheet" href="css/custom-global.css">
+
+        <!-- Custom styles for Letras de Cambio -->
+        <style>
+          .letra-form {
+            background: #fff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+          }
+          
+          .form-section {
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #eee;
+          }
+          
+          .form-section:last-child {
+            border-bottom: none;
+          }
+          
+          .form-section h3 {
+            color: #0b2a4a;
+            margin-bottom: 15px;
+            font-size: 18px;
+            font-weight: 600;
+          }
+          
+          .form-control {
+            padding: 12px 16px;
+            border: 2px solid #e9ecef;
+            border-radius: 8px;
+            font-size: 14px;
+            transition: border-color 0.3s ease;
+          }
+          
+          .form-control:focus {
+            border-color: #007bff;
+            box-shadow: 0 0 0 0.2rem rgba(0,123,255,0.25);
+          }
+          
+          .btn-generate {
+            background: linear-gradient(135deg, #007bff, #0056b3);
+            border: none;
+            padding: 14px 30px;
+            border-radius: 8px;
+            color: white;
+            font-weight: 600;
+            font-size: 16px;
+            transition: all 0.3s ease;
+            width: 100%;
+          }
+          
+          .btn-generate:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(0,123,255,0.3);
+            background: linear-gradient(135deg, #0056b3, #004494);
+          }
+          
+          .letra-preview {
+            background: #fff;
+            border: 2px solid #ddd;
+            border-radius: 12px;
+            padding: 40px;
+            margin: 30px 0;
+            font-family: 'Times New Roman', serif;
+            line-height: 1.6;
+            position: relative;
+            min-height: 600px;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+          }
+          
+          .letra-header {
+            text-align: center;
+            border-bottom: 2px solid #000;
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+          }
+          
+          .letra-title {
+            font-size: 24px;
+            font-weight: bold;
+            margin: 0;
+            color: #000;
+          }
+          
+          .letra-field {
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+          }
+          
+          .letra-label {
+            font-weight: bold;
+            min-width: 120px;
+            color: #000;
+          }
+          
+          .letra-value {
+            border-bottom: 1px solid #000;
+            padding: 2px 5px;
+            min-width: 200px;
+            color: #000;
+            background: #f8f9fa;
+          }
+          
+          .letra-signature {
+            margin-top: 40px;
+            text-align: center;
+          }
+          
+          .signature-line {
+            border-bottom: 1px solid #000;
+            width: 300px;
+            margin: 20px auto 5px;
+            height: 40px;
+          }
+          
+          .print-section {
+            text-align: center;
+            margin: 30px 0;
+          }
+          
+          .btn-print {
+            background: #28a745;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 8px;
+            color: white;
+            font-weight: 600;
+            margin: 0 10px;
+            transition: all 0.3s ease;
+          }
+          
+          .btn-print:hover {
+            background: #218838;
+            transform: translateY(-2px);
+          }
+          
+          .info-box {
+            background: linear-gradient(135deg, #e3f2fd, #f3e5f5);
+            border-left: 4px solid #2196f3;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 30px 0;
+          }
+          
+          .warning-text {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 4px;
+          }
+          
+          .amount-converter {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 10px;
+          }
+          
+          /* Mobile responsive */
+          @media (max-width: 768px) {
+            .letra-form {
+              padding: 20px 15px;
+            }
+            
+            .letra-preview {
+              padding: 20px 15px;
+              margin: 20px -15px;
+              border-radius: 0;
+            }
+            
+            .letra-field {
+              flex-direction: column;
+              align-items: flex-start;
+              gap: 5px;
+            }
+            
+            .letra-label {
+              min-width: auto;
+            }
+            
+            .letra-value {
+              width: 100%;
+              min-width: auto;
+            }
+            
+            .signature-line {
+              width: 100%;
+              max-width: 250px;
+            }
+          }
+          
+          @media print {
+            body * {
+              visibility: hidden;
+            }
+            .letra-preview, .letra-preview * {
+              visibility: visible;
+            }
+            .letra-preview {
+              position: absolute;
+              left: 0;
+              top: 0;
+              width: 100%;
+              padding: 40px;
+              box-shadow: none;
+              border: 2px solid #000;
+            }
+            .print-section {
+              display: none;
+            }
+          }
+
+          /* Navigation styles */
+          #fh5co-header { position: fixed !important; top: 0 !important; left: 0 !important; right: 0 !important; z-index: 999999 !important; background: transparent !important; }
+          .fh5co-main-nav ul { display: flex !important; justify-content: center !important; gap: 12px !important; }
+          .fh5co-main-nav ul li a { color: #fff !important; text-shadow: 0 2px 8px rgba(0,0,0,0.8) !important; }
+          .fh5co-hero .overlay, .fh5co-parallax .overlay { z-index: 1000 !important; }
+
+          html, body { height: 100%; margin: 0; padding: 0; }
+          .fh5co-hero {
+            min-height: 100vh !important;
+            background-size: cover !important;
+            background-position: center top !important;
+            background-repeat: no-repeat !important;
+            margin: 0 !important;
+            padding: 0 !important;
+          }
+
+          #fh5co-header { z-index: 1000000 !important; }
+          .fh5co-hero > .overlay {
+            background: rgba(0,0,0,0.25) !important;
+          }
+          .fh5co-hero .fh5co-intro, .fh5co-hero h1, .fh5co-hero p {
+            color: #fff !important;
+            z-index: 2000 !important;
+            text-shadow: 0 2px 6px rgba(0,0,0,0.6);
+          }
+
+          @media screen and (max-width: 768px) {
+            .mobile-nav-panel {
+              top: 0 !important;
+              left: 0 !important;
+              right: 0 !important;
+              bottom: auto !important;
+              transform: none !important;
+              min-width: 100vw;
+              max-width: 100vw;
+              border-radius: 0 0 14px 14px;
+              box-shadow: 0 8px 32px rgba(0,0,0,0.18);
+              padding: 16px 0 8px 0;
+              align-items: center;
+              justify-content: flex-start;
+              animation: none !important;
+              transition: none !important;
+            }
+            .mobile-nav-panel.show {
+              display: flex !important;
+            }
+            .mobile-nav-panel a {
+              font-size: 1.25rem !important;
+            }
+          }
+
+          .mobile-nav-panel {
+            background: #111 !important;
+            justify-content: center !important;
+            align-items: center !important;
+          }
+          .mobile-nav-close {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+            text-align: center;
+            padding: 18px 0;
+            font-size: 1.1em;
+            color: #fff !important;
+            background: none;
+            border: none;
+            cursor: pointer;
+            font-weight: 400;
+          }
+          .mobile-nav-close {
+            background: #fff !important;
+            color: #111 !important;
+            border-radius: 50%;
+            width: 44px;
+            height: 44px;
+            justify-content: center !important;
+            align-items: center !important;
+            display: flex;
+            font-size: 1.5em;
+            margin-left: auto;
+            margin-right: 8px;
+          }
+          .minimal-nav-btn span span {
+            background: #fff !important;
+          }
+
+          .language-selector {
+            position: fixed;
+            top: 70px;
+            left: 16px;
+            z-index: 1000002;
+            display: flex;
+            gap: 8px;
+            background: rgba(255,255,255,0.12);
+            border-radius: 18px;
+            padding: 4px 8px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+            transition: background 0.2s;
+          }
+          .language-selector .lang-btn {
+            background: none;
+            border: none;
+            font-size: 1.6em;
+            cursor: pointer;
+            padding: 2px 4px;
+            border-radius: 50%;
+            transition: background 0.2s;
+          }
+          .language-selector .lang-btn.selected {
+            background: #fff;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+          }
+          @media screen and (max-width: 768px) {
+            .language-selector {
+              position: fixed;
+              top: auto;
+              bottom: 16px;
+              left: 50%;
+              transform: translateX(-50%);
+              background: rgba(0,0,0,0.85);
+              padding: 6px 12px;
+              border-radius: 22px;
+              box-shadow: 0 2px 16px rgba(0,0,0,0.18);
+              gap: 12px;
+            }
+            .language-selector .lang-btn {
+              font-size: 2em;
+              color: #fff;
+              background: none;
+            }
+            .language-selector .lang-btn.selected {
+              background: #fff;
+              color: #222;
+            }
+          }
+
+          .fh5co-main-nav ul li a span {
+            display: inline-block !important;
+            padding-bottom: 3px !important;
+            border-bottom: 2px solid transparent !important;
+            transition: border-color 0.18s ease, padding-bottom 0.12s ease !important;
+          }
+          .fh5co-main-nav ul li a:hover span,
+          .fh5co-main-nav ul li.fh5co-active a span {
+            border-bottom-color: #fff !important;
+          }
+
+          .mobile-nav-panel a {
+            position: relative !important;
+            padding-bottom: 8px !important;
+          }
+          .mobile-nav-panel a::after {
+            content: "" !important;
+            position: absolute !important;
+            left: 8% !important;
+            right: 8% !important;
+            bottom: 4px !important;
+            height: 2px !important;
+            background: #fff !important;
+            transform: scaleX(0) !important;
+            transform-origin: left center !important;
+            transition: transform 0.18s ease, background-color 0.18s ease !important;
+          }
+          .mobile-nav-panel a:hover::after,
+          .mobile-nav-panel a:focus::after,
+          .mobile-nav-panel a:active::after {
+            transform: scaleX(1) !important;
+          }
+        </style>
+
+        <!-- Modernizr JS -->
+        <script src="js/modernizr-2.6.2.min.js"></script>
+        <!-- FOR IE9 below -->
+        <!--[if lt IE 9]>
+        <script src="js/respond.min.js"></script>
+        <![endif]-->
+
+        </head>
+        <body>
+        
+        <div class="language-selector" id="languageSelector">
+          <button class="lang-btn" data-lang="es" aria-label="Español">🇪🇸</button>
+          <button class="lang-btn" data-lang="en" aria-label="English">🇬🇧</button>
+          <button class="lang-btn" data-lang="zh" aria-label="Chinese">🇨🇳</button>
+          <button class="lang-btn" data-lang="ar" aria-label="Arabic">🇸🇦</button>
+        </div>
+
+        <div id="fh5co-wrap">
+                <header id="fh5co-header">
+                  <div class="container">
+                    <nav class="fh5co-main-nav">
+                      <!-- Botón hamburguesa solo visible en móvil -->
+                      <button class="minimal-nav-btn" id="minimalNavBtn" aria-label="Abrir menú" type="button" tabindex="0">
+                        <span style="display:inline-block;width:28px;height:28px;position:relative;">
+                          <span style="position:absolute;top:6px;left:0;width:100%;height:4px;background:#222;border-radius:2px;"></span>
+                          <span style="position:absolute;top:12px;left:0;width:100%;height:4px;background:#222;border-radius:2px;"></span>
+                          <span style="position:absolute;top:18px;left:0;width:100%;height:4px;background:#222;border-radius:2px;"></span>
+                        </span>
+                      </button>
+                      <!-- Panel de navegación móvil unificado -->
+                      <div class="mobile-nav-panel" id="mobileNavPanel" role="menu" aria-hidden="true">
+                        <a href="index.html">Inicio</a>
+                        <a href="services.html">Servicios</a>
+                        <a href="about.html">Sobre Nosotros</a>
+                        <a href="propiedad-industrial.html">Propiedad Industrial</a>
+                        <a href="letras-de-cambio.html">Letra de Cambio</a>
+                        <a href="ibex35.html">IBEX 35</a>
+                        <a href="contact.html">Contacto</a>
+                        <span class="mobile-nav-close" id="mobileNavClose" tabindex="0" style="justify-content: flex-end;">&#10005;</span>
+                      </div>
+                      <div class="collapse navbar-collapse" id="navbarNav" aria-hidden="false">
+                        <ul>
+                          <li><a href="index.html"><span>Inicio</span></a></li>
+                          <li><a href="services.html"><span>Servicios</span></a></li>
+                          <li><a href="about.html"><span>Sobre Nosotros</span></a></li>
+                          <li><a href="propiedad-industrial.html"><span>Propiedad Industrial</span></a></li>
+                          <li class="fh5co-active"><a href="letras-de-cambio.html"><span>Letra de Cambio</span></a></li>
+                          <li><a href="ibex35.html"><span>IBEX 35</span></a></li>
+                          <li><a href="contact.html"><span>Contacto</span></a></li>
+                        </ul>
+                      </div>
+                    </nav>
+                  </div>
+                </header>
+
+        <!-- Hero Section -->
+        <div id="hero-letra" class="fh5co-hero" style="background-image: url('images/hero_3.jpg');" data-stellar-background-ratio="0.5">
+                <div class="overlay"></div>
+                <div class="container">
+                        <div class="row">
+                                <div class="col-md-8 col-md-offset-2 text-center fh5co-table">
+                                        <div class="fh5co-intro fh5co-table-cell">
+                                                <h1>Generador de Letras de Cambio</h1>
+                                                <p>Herramienta profesional para crear letras de cambio de forma rápida y precisa. Rellena los campos y genera tu documento listo para firmar e imprimir.</p>
+                                        </div>
+                                </div>
+                        </div>
+                </div>
+        </div>
+
+        <!-- Main Content Section -->
+        <div id="contenido-letra" class="fh5co-section">
+                <div class="container">
+                        <div class="row">
+                                <div class="col-md-12">
+                                        
+                                        <div class="info-box">
+                                                <h3><i class="icon-info"></i> ¿Qué es una letra de cambio?</h3>
+                                                <p>Una letra de cambio es un documento mercantil que contiene una orden incondicional de pago por una cantidad determinada, donde una persona (girador) ordena a otra (girado) que pague una suma de dinero a un beneficiario en una fecha determinada. Es un instrumento de crédito ampliamente utilizado en el comercio.</p>
+                                        </div>
+
+                                        <div class="info-box">
+                                                <h3><i class="icon-docs"></i> Títulos valores: Letra de cambio, Cheque y Pagaré</h3>
+                                                <p>La letra de cambio forma parte de los <strong>títulos valores</strong>, documentos mercantiles que acreditan un derecho de crédito y permiten su transmisión. Los tres principales son:</p>
+                                                
+                                                <div style="margin-top: 20px;">
+                                                        <h4 style="color: #0b2a4a; font-size: 16px; margin-bottom: 10px;"><i class="icon-docs"></i> Letra de Cambio</h4>
+                                                        <p><strong>Definición:</strong> Documento por el que una persona (girador) ordena a otra (girado) que pague una cantidad determinada a un tercero (beneficiario) en una fecha futura.</p>
+                                                        <p><strong>Características clave:</strong></p>
+                                                        <ul style="margin-left: 20px;">
+                                                                <li>Involucra tres partes: girador, girado y beneficiario</li>
+                                                                <li>Pago aplazado a una fecha de vencimiento específica</li>
+                                                                <li>Puede ser endosada (transferida a terceros)</li>
+                                                                <li>Requiere aceptación del girado para mayor garantía</li>
+                                                                <li>Útil para operaciones comerciales con crédito</li>
+                                                        </ul>
+                                                </div>
+
+                                                <div style="margin-top: 20px;">
+                                                        <h4 style="color: #0b2a4a; font-size: 16px; margin-bottom: 10px;"><i class="icon-credit-card"></i> Cheque</h4>
+                                                        <p><strong>Definición:</strong> Orden de pago inmediata contra una cuenta bancaria, donde el librador ordena al banco que pague una cantidad al beneficiario.</p>
+                                                        <p><strong>Diferencias con la letra de cambio:</strong></p>
+                                                        <ul style="margin-left: 20px;">
+                                                                <li>Pago <strong>inmediato</strong> (no aplazado)</li>
+                                                                <li>El girado siempre es un banco</li>
+                                                                <li>No requiere aceptación</li>
+                                                                <li>Caduca a los 15 días de su emisión</li>
+                                                                <li>Ideal para pagos instantáneos</li>
+                                                        </ul>
+                                                </div>
+
+                                                <div style="margin-top: 20px;">
+                                                        <h4 style="color: #0b2a4a; font-size: 16px; margin-bottom: 10px;"><i class="icon-edit"></i> Pagaré</h4>
+                                                        <p><strong>Definición:</strong> Promesa escrita de pago donde el emisor se compromete a pagar una cantidad específica en una fecha determinada.</p>
+                                                        <p><strong>Diferencias con la letra de cambio:</strong></p>
+                                                        <ul style="margin-left: 20px;">
+                                                                <li>Solo involucra <strong>dos partes</strong>: emisor y beneficiario</li>
+                                                                <li>El emisor es quien debe pagar (no ordena a un tercero)</li>
+                                                                <li>Es una promesa de pago, no una orden</li>
+                                                                <li>No requiere aceptación</li>
+                                                                <li>Más simple y directo que la letra de cambio</li>
+                                                        </ul>
+                                                </div>
+
+                                                <div class="warning-text" style="margin-top: 20px;">
+                                                        <p><strong><i class="icon-attention"></i> ¿Cuándo usar cada uno?</strong></p>
+                                                        <ul style="margin-left: 20px; margin-top: 10px;">
+                                                                <li><strong>Letra de cambio:</strong> Para operaciones comerciales con pago aplazado donde intervienen múltiples partes</li>
+                                                                <li><strong>Cheque:</strong> Para pagos inmediatos con fondos en cuenta bancaria</li>
+                                                                <li><strong>Pagaré:</strong> Para préstamos personales o compromisos de pago directos entre dos partes</li>
+                                                        </ul>
+                                                </div>
+
+                                                <p style="margin-top: 20px; font-size: 13px; color: #666;">
+                                                        <em>Fuente: Información basada en la normativa comercial española y guías de instituciones financieras reconocidas.</em>
+                                                </p>
+                                        </div>
+                                        
+                                        <div class="row">
+                                                <!-- Formulario -->
+                                                <div class="col-md-6">
+                                                        <div class="letra-form">
+                                                                <h2>Complete los datos de la letra de cambio</h2>
+                                                                <form id="letraForm">
+                                                                        
+                                                                        <!-- Datos básicos -->
+                                                                        <div class="form-section">
+                                                                                <h3><i class="icon-calendar"></i> Datos básicos</h3>
+                                                                                <div class="row">
+                                                                                        <div class="col-md-6">
+                                                                                                <label for="lugarLibramiento">Lugar de libramiento</label>
+                                                                                                <input type="text" class="form-control" id="lugarLibramiento" placeholder="Ej: Madrid">
+                                                                                        </div>
+                                                                                        <div class="col-md-6">
+                                                                                                <label for="fechaLibramiento">Fecha de libramiento</label>
+                                                                                                <input type="date" class="form-control" id="fechaLibramiento">
+                                                                                        </div>
+                                                                                </div>
+                                                                                <div class="row" style="margin-top: 15px;">
+                                                                                        <div class="col-md-6">
+                                                                                                <label for="fechaVencimiento">Fecha de vencimiento</label>
+                                                                                                <input type="date" class="form-control" id="fechaVencimiento">
+                                                                                        </div>
+                                                                                        <div class="col-md-6">
+                                                                                                <label for="domicilioPago">Domicilio de pago</label>
+                                                                                                <input type="text" class="form-control" id="domicilioPago" placeholder="Dirección del pago">
+                                                                                        </div>
+                                                                                </div>
+                                                                        </div>
+                                                                        
+                                                                        <!-- Importe -->
+                                                                        <div class="form-section">
+                                                                                <h3><i class="icon-euro"></i> Importe</h3>
+                                                                                <label for="importe">Cantidad (en números)</label>
+                                                                                <input type="number" step="0.01" class="form-control" id="importe" placeholder="1500.00" onchange="convertirALetras()">
+                                                                                <div class="amount-converter">
+                                                                                        <label>Cantidad en letras (se completa automáticamente):</label>
+                                                                                        <input type="text" class="form-control" id="importeLetras" readonly>
+                                                                                </div>
+                                                                        </div>
+                                                                        
+                                                                        <!-- Partes involucradas -->
+                                                                        <div class="form-section">
+                                                                                <h3><i class="icon-users"></i> Girador (quien emite la letra)</h3>
+                                                                                <label for="nombreGirador">Nombre completo</label>
+                                                                                <input type="text" class="form-control" id="nombreGirador" placeholder="Nombre del girador">
+                                                                                <label for="domicilioGirador" style="margin-top: 10px;">Domicilio</label>
+                                                                                <input type="text" class="form-control" id="domicilioGirador" placeholder="Dirección del girador">
+                                                                        </div>
+                                                                        
+                                                                        <div class="form-section">
+                                                                                <h3><i class="icon-user"></i> Girado (quien debe pagar)</h3>
+                                                                                <label for="nombreGirado">Nombre completo</label>
+                                                                                <input type="text" class="form-control" id="nombreGirado" placeholder="Nombre del girado">
+                                                                                <label for="domicilioGirado" style="margin-top: 10px;">Domicilio</label>
+                                                                                <input type="text" class="form-control" id="domicilioGirado" placeholder="Dirección del girado">
+                                                                        </div>
+                                                                        
+                                                                        <div class="form-section">
+                                                                                <h3><i class="icon-trophy"></i> Beneficiario (quien recibe el dinero)</h3>
+                                                                                <label for="nombreBeneficiario">Nombre completo</label>
+                                                                                <input type="text" class="form-control" id="nombreBeneficiario" placeholder="Nombre del beneficiario">
+                                                                        </div>
+                                                                        
+                                                                        <!-- Aval (opcional) -->
+                                                                        <div class="form-section">
+                                                                                <h3><i class="icon-shield"></i> Aval (opcional)</h3>
+                                                                                <div class="checkbox">
+                                                                                        <label>
+                                                                                                <input type="checkbox" id="tieneAval" onchange="toggleAval()"> Incluir aval
+                                                                                        </label>
+                                                                                </div>
+                                                                                <div id="avalSection" style="display: none; margin-top: 15px;">
+                                                                                        <label for="nombreAval">Nombre del aval</label>
+                                                                                        <input type="text" class="form-control" id="nombreAval" placeholder="Nombre del avalista">
+                                                                                        <label for="domicilioAval" style="margin-top: 10px;">Domicilio del aval</label>
+                                                                                        <input type="text" class="form-control" id="domicilioAval" placeholder="Dirección del avalista">
+                                                                                </div>
+                                                                        </div>
+                                                                        
+                                                                        <button type="button" class="btn btn-generate" onclick="generarLetra()">
+                                                                                <i class="icon-magic-wand"></i> Generar Letra de Cambio
+                                                                        </button>
+                                                                </form>
+                                                        </div>
+                                                </div>
+                                                
+                                                <!-- Vista previa -->
+                                                <div class="col-md-6">
+                                                        <div id="letraPreview" class="letra-preview" style="display: none;">
+                                                                <div class="letra-header">
+                                                                        <h1 class="letra-title">LETRA DE CAMBIO</h1>
+                                                                </div>
+                                                                
+                                                                <div class="letra-field">
+                                                                        <span class="letra-label">Por esta letra de cambio:</span>
+                                                                </div>
+                                                                
+                                                                <div class="letra-field">
+                                                                        <span class="letra-label">Lugar:</span>
+                                                                        <span class="letra-value" id="preview-lugar"></span>
+                                                                        <span class="letra-label" style="margin-left: 20px;">Fecha:</span>
+                                                                        <span class="letra-value" id="preview-fecha"></span>
+                                                                </div>
+                                                                
+                                                                <div class="letra-field">
+                                                                        <span class="letra-label">Importe:</span>
+                                                                        <span class="letra-value" id="preview-importe"></span>
+                                                                        <span style="margin-left: 10px;">€</span>
+                                                                </div>
+                                                                
+                                                                <div class="letra-field">
+                                                                        <span class="letra-label">En letras:</span>
+                                                                        <span class="letra-value" id="preview-importe-letras"></span>
+                                                                </div>
+                                                                
+                                                                <div class="letra-field">
+                                                                        <span class="letra-label">Vencimiento:</span>
+                                                                        <span class="letra-value" id="preview-vencimiento"></span>
+                                                                </div>
+                                                                
+                                                                <div class="letra-field">
+                                                                        <span class="letra-label">Páguese a:</span>
+                                                                        <span class="letra-value" id="preview-beneficiario"></span>
+                                                                </div>
+                                                                
+                                                                <div class="letra-field">
+                                                                        <span class="letra-label">Domicilio de pago:</span>
+                                                                        <span class="letra-value" id="preview-domicilio-pago"></span>
+                                                                </div>
+                                                                
+                                                                <div style="margin: 30px 0;">
+                                                                        <strong>DATOS DEL GIRADO (quien debe pagar):</strong><br>
+                                                                        <span id="preview-girado-nombre"></span><br>
+                                                                        <span id="preview-girado-domicilio"></span>
+                                                                </div>
+                                                                
+                                                                <div id="avalInfo" style="margin: 20px 0; display: none;">
+                                                                        <strong>AVAL:</strong><br>
+                                                                        <span id="preview-aval-nombre"></span><br>
+                                                                        <span id="preview-aval-domicilio"></span>
+                                                                </div>
+                                                                
+                                                                <div class="letra-signature" style="margin-top: 40px;">
+                                                                        <div style="float: left; width: 48%;">
+                                                                                <div class="signature-line"></div>
+                                                                                <div>Firma del Girador</div>
+                                                                                <div id="preview-girador-nombre" style="margin-top: 10px; font-weight: bold;"></div>
+                                                                                <div id="preview-girador-domicilio" style="font-size: 12px;"></div>
+                                                                        </div>
+                                                                        
+                                                                        <div style="float: right; width: 48%;">
+                                                                                <div class="signature-line"></div>
+                                                                                <div>Firma del Girado (Aceptación)</div>
+                                                                                <div style="margin-top: 10px; font-size: 12px;">
+                                                                                        Acepto y me comprometo a pagar esta letra<br>
+                                                                                        en la fecha de vencimiento establecida.
+                                                                                </div>
+                                                                        </div>
+                                                                        <div style="clear: both;"></div>
+                                                                </div>
+                                                        </div>
+                                                        
+                                                        <div class="print-section" id="printSection" style="display: none;">
+                                                                <button type="button" class="btn btn-print" onclick="window.print()">
+                                                                        <i class="icon-printer"></i> Imprimir Letra
+                                                                </button>
+                                                                <button type="button" class="btn btn-print" style="background: #17a2b8;" onclick="descargarPDF()">
+                                                                        <i class="icon-download"></i> Descargar PDF
+                                                                </button>
+                                                        </div>
+                                                </div>
+                                        </div>
+                                        
+                                        <div class="warning-text">
+                                                <strong>⚠️ Aviso Legal:</strong> Esta herramienta es únicamente para generar el formato de la letra de cambio. Para que tenga validez legal, debe incluir el timbre fiscal correspondiente según el importe. Consulte con un profesional para asegurar el cumplimiento de todos los requisitos legales.
+                                        </div>
+                                        
+                                        <div class="info-box" style="margin-top: 30px;">
+                                                <h3>Información adicional sobre letras de cambio</h3>
+                                                <div class="row">
+                                                        <div class="col-md-4">
+                                                                <h4>📋 Requisitos</h4>
+                                                                <ul>
+                                                                        <li>Timbre fiscal obligatorio</li>
+                                                                        <li>Firmas del girador y girado</li>
+                                                                        <li>Datos completos de todas las partes</li>
+                                                                        <li>Fechas claras y válidas</li>
+                                                                </ul>
+                                                        </div>
+                                                        <div class="col-md-4">
+                                                                <h4>⏰ Plazos</h4>
+                                                                <ul>
+                                                                        <li>Aceptación: al presentarse</li>
+                                                                        <li>Pago: fecha de vencimiento</li>
+                                                                        <li>Protesto: días hábiles siguientes</li>
+                                                                        <li>Acciones judiciales: 3 años</li>
+                                                                </ul>
+                                                        </div>
+                                                        <div class="col-md-4">
+                                                                <h4>⚖️ Aspectos Legales</h4>
+                                                                <ul>
+                                                                        <li>Título ejecutivo</li>
+                                                                        <li>Solidaridad de firmantes</li>
+                                                                        <li>Posibilidad de endoso</li>
+                                                                        <li>Prescripción por tiempo</li>
+                                                                </ul>
+                                                        </div>
+                                                </div>
+                                        </div>
+                                </div>
+                        </div>
+                </div>
+        </div>
+
+        </div> <!-- END fh5co-wrap -->
+
+        <footer id="fh5co-footer">
+                <div class="container">
+                        <div class="row">
+                                <div class="col-md-4">
+                                        <h3>López-Espadafor & Asociados</h3>
+                                        <p>Tu asesoría fiscal de confianza. Ofrecemos herramientas profesionales para la gestión empresarial, incluyendo generadores de documentos mercantiles como letras de cambio.</p>
+                                </div>
+                                <div class="col-md-3 col-md-push-1">
+                                        <h3>Enlaces Rápidos</h3>
+                                        <ul>
+                                                <li><a href="about.html">Sobre Nosotros</a></li>
+                                                <li><a href="services.html">Servicios</a></li>
+                                                <li><a href="propiedad-industrial.html">Propiedad Industrial</a></li>
+                                                <li><a href="letras-de-cambio.html">Letra de Cambio</a></li>
+                                                <li><a href="contact.html">Contacto</a></li>
+                                        </ul>
+                                </div>
+                                <div class="col-md-3 col-md-push-1">
+                                        <h3>Herramientas</h3>
+                                        <ul>
+                                                <li><a href="letras-de-cambio.html">Generador de Letras de Cambio</a></li>
+                                                <li><a href="contact.html">Consultoría Personalizada</a></li>
+                                                <li><a href="services.html">Asesoría Fiscal</a></li>
+                                        </ul>
+                                </div>
+                                <div class="col-md-2 col-md-push-1">
+                                        <h3>Síguenos</h3>
+                                        <ul class="fh5co-social-icons">
+                                                <li><a href="#"><i class="icon-twitter"></i></a></li>
+                                                <li><a href="#"><i class="icon-facebook"></i></a></li>
+                                                <li><a href="#"><i class="icon-linkedin"></i></a></li>
+                                                <li><a href="#"><i class="icon-dribbble"></i></a></li>
+                                        </ul>
+                                </div>
+                        </div>
+                        <div class="row">
+                                <div class="col-md-12 fh5co-copyright text-center">
+                                        <p>&copy; 2025 López-Espadafor & Asociados. Todos los derechos reservados.</p>
+                                </div>
+                        </div>
+                </div>
+        </footer>
+        
+        <!-- jQuery -->
+        <script src="js/jquery.min.js"></script>
+        <!-- jQuery Easing -->
+        <script src="js/jquery.easing.1.3.js"></script>
+        <!-- Bootstrap -->
+        <script src="js/bootstrap.min.js"></script>
+        <!-- Waypoints -->
+        <script src="js/jquery.waypoints.min.js"></script>
+        <!-- Stellar -->
+        <script src="js/jquery.stellar.min.js"></script>
+        <!-- Main -->
+        <script src="js/main.js"></script>
+        <!-- Site-specific -->
+        <script src="js/site.js"></script>
+        
+        <!-- Custom JavaScript para Letras de Cambio -->
+        <script>
+                // Establecer fecha actual por defecto
+                document.addEventListener('DOMContentLoaded', function() {
+                        const fechaHoy = new Date().toISOString().split('T')[0];
+                        document.getElementById('fechaLibramiento').value = fechaHoy;
+                        
+                        // Fecha de vencimiento 30 días después
+                        const fechaVenc = new Date();
+                        fechaVenc.setDate(fechaVenc.getDate() + 30);
+                        document.getElementById('fechaVencimiento').value = fechaVenc.toISOString().split('T')[0];
+                });
+                
+                // Toggle aval section
+                function toggleAval() {
+                        const checkbox = document.getElementById('tieneAval');
+                        const section = document.getElementById('avalSection');
+                        const previewAval = document.getElementById('avalInfo');
+                        
+                        if (checkbox.checked) {
+                                section.style.display = 'block';
+                        } else {
+                                section.style.display = 'none';
+                                previewAval.style.display = 'none';
+                                document.getElementById('nombreAval').value = '';
+                                document.getElementById('domicilioAval').value = '';
+                        }
+                }
+                
+                // Convertir números a letras
+                function convertirALetras() {
+                        const importe = document.getElementById('importe').value;
+                        if (importe) {
+                                const letras = numeroALetras(parseFloat(importe));
+                                document.getElementById('importeLetras').value = letras + ' EUROS';
+                        }
+                }
+                
+                // Función para convertir números a letras
+                function numeroALetras(num) {
+                        const unidades = ['', 'uno', 'dos', 'tres', 'cuatro', 'cinco', 'seis', 'siete', 'ocho', 'nueve'];
+                        const decenas = ['', '', 'veinte', 'treinta', 'cuarenta', 'cincuenta', 'sesenta', 'setenta', 'ochenta', 'noventa'];
+                        const especiales = ['diez', 'once', 'doce', 'trece', 'catorce', 'quince', 'dieciséis', 'diecisiete', 'dieciocho', 'diecinueve'];
+                        const centenas = ['', 'ciento', 'doscientos', 'trescientos', 'cuatrocientos', 'quinientos', 'seiscientos', 'setecientos', 'ochocientos', 'novecientos'];
+                        
+                        if (num === 0) return 'cero';
+                        
+                        let resultado = '';
+                        let entero = Math.floor(num);
+                        let decimal = Math.round((num - entero) * 100);
+                        
+                        // Procesar parte entera
+                        if (entero >= 1000000) {
+                                const millones = Math.floor(entero / 1000000);
+                                resultado += numeroALetrasSimple(millones) + ' millón';
+                                if (millones > 1) resultado += 'es';
+                                entero = entero % 1000000;
+                                if (entero > 0) resultado += ' ';
+                        }
+                        
+                        if (entero >= 1000) {
+                                const miles = Math.floor(entero / 1000);
+                                if (miles === 1) {
+                                        resultado += 'mil ';
+                                } else {
+                                        resultado += numeroALetrasSimple(miles) + ' mil ';
+                                }
+                                entero = entero % 1000;
+                        }
+                        
+                        if (entero > 0) {
+                                resultado += numeroALetrasSimple(entero);
+                        }
+                        
+                        // Agregar decimales si existen
+                        if (decimal > 0) {
+                                resultado += ' con ' + numeroALetrasSimple(decimal) + ' céntimos';
+                        }
+                        
+                        return resultado.toUpperCase();
+                        
+                        function numeroALetrasSimple(n) {
+                                if (n === 0) return '';
+                                if (n < 10) return unidades[n];
+                                if (n >= 10 && n < 20) return especiales[n - 10];
+                                if (n >= 20 && n < 100) {
+                                        if (n % 10 === 0) return decenas[Math.floor(n / 10)];
+                                        return decenas[Math.floor(n / 10)] + ' y ' + unidades[n % 10];
+                                }
+                                if (n >= 100 && n < 1000) {
+                                        let cent = Math.floor(n / 100);
+                                        let resto = n % 100;
+                                        if (n === 100) return 'cien';
+                                        if (resto === 0) return centenas[cent];
+                                        return centenas[cent] + ' ' + numeroALetrasSimple(resto);
+                                }
+                                return n.toString();
+                        }
+                }
+                
+                // Generar letra de cambio
+                function generarLetra() {
+                        // Validar campos obligatorios
+                        const campos = ['lugarLibramiento', 'fechaLibramiento', 'fechaVencimiento', 'importe', 'nombreGirador', 'domicilioGirador', 'nombreGirado', 'domicilioGirado', 'nombreBeneficiario'];
+                        
+                        for (let campo of campos) {
+                                if (!document.getElementById(campo).value.trim()) {
+                                        alert('Por favor complete todos los campos obligatorios');
+                                        document.getElementById(campo).focus();
+                                        return;
+                                }
+                        }
+                        
+                        // Llenar vista previa
+                        document.getElementById('preview-lugar').textContent = document.getElementById('lugarLibramiento').value;
+                        document.getElementById('preview-fecha').textContent = formatearFecha(document.getElementById('fechaLibramiento').value);
+                        document.getElementById('preview-importe').textContent = parseFloat(document.getElementById('importe').value).toFixed(2);
+                        document.getElementById('preview-importe-letras').textContent = document.getElementById('importeLetras').value;
+                        document.getElementById('preview-vencimiento').textContent = formatearFecha(document.getElementById('fechaVencimiento').value);
+                        document.getElementById('preview-beneficiario').textContent = document.getElementById('nombreBeneficiario').value;
+                        document.getElementById('preview-domicilio-pago').textContent = document.getElementById('domicilioPago').value || document.getElementById('domicilioGirado').value;
+                        document.getElementById('preview-girado-nombre').textContent = document.getElementById('nombreGirado').value;
+                        document.getElementById('preview-girado-domicilio').textContent = document.getElementById('domicilioGirado').value;
+                        document.getElementById('preview-girador-nombre').textContent = document.getElementById('nombreGirador').value;
+                        document.getElementById('preview-girador-domicilio').textContent = document.getElementById('domicilioGirador').value;
+                        
+                        // Mostrar aval si existe
+                        if (document.getElementById('tieneAval').checked) {
+                                document.getElementById('preview-aval-nombre').textContent = document.getElementById('nombreAval').value;
+                                document.getElementById('preview-aval-domicilio').textContent = document.getElementById('domicilioAval').value;
+                                document.getElementById('avalInfo').style.display = 'block';
+                        }
+                        
+                        // Mostrar vista previa y botones
+                        document.getElementById('letraPreview').style.display = 'block';
+                        document.getElementById('printSection').style.display = 'block';
+                        
+                        // Scroll a la vista previa
+                        document.getElementById('letraPreview').scrollIntoView({ behavior: 'smooth' });
+                }
+                
+                // Formatear fecha
+                function formatearFecha(fecha) {
+                        const meses = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
+                        const f = new Date(fecha + 'T00:00:00');
+                        return f.getDate() + ' de ' + meses[f.getMonth()] + ' de ' + f.getFullYear();
+                }
+                
+                // Descargar como PDF (funcionalidad básica)
+                function descargarPDF() {
+                        window.print();
+                        // Aquí se podría implementar una librería como jsPDF para mejor funcionalidad
+                }
+        </script>
+
+        </body>
+</html>

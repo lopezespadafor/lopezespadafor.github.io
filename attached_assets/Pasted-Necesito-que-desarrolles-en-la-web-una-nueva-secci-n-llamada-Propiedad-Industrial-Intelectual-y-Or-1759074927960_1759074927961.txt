@@ -1,0 +1,99 @@
+Necesito que desarrolles en la web una nueva sección llamada “Propiedad Industrial, Intelectual y Ordenación de Mercado”, manteniendo el mismo diseño, tipografías y estilo visual que el resto de la página.
+
+Quiero que esta sección incluya lo siguiente:
+
+📑 Contenidos a incluir
+
+Introducción general
+
+Breve explicación de qué es la Propiedad Industrial, la Propiedad Intelectual y la Ordenación de Mercado.
+
+Diferencias entre ellas.
+
+Por qué son importantes para empresas, emprendedores e innovadores.
+
+Propiedad Industrial
+
+Subapartados:
+
+Marcas y signos distintivos
+
+Patentes y modelos de utilidad
+
+Diseños industriales
+
+Topografías de semiconductores
+
+Para cada uno: definición, qué protege, duración, ventajas, limitaciones, procedimiento básico, costes orientativos y enlaces a recursos (formularios, buscadores de la OEPM, etc.).
+
+Propiedad Intelectual
+
+Explicación de derechos de autor, software y derechos conexos.
+
+Qué protege, cómo registrarlo, duración, limitaciones y ejemplos prácticos.
+
+Diferencia con la Propiedad Industrial.
+
+Ordenación de Mercado
+
+Concepto de libre competencia y prácticas anticompetitivas.
+
+Autoridades reguladoras (CNMC, normativa europea).
+
+Cómo afecta a empresas innovadoras y titulares de PI.
+
+Ejemplos de aplicación real.
+
+Trámites y procedimientos
+
+Explicación de trámites básicos: registro de marca, solicitud de patente, renovación.
+
+Plazos, tasas y pasos resumidos.
+
+Botones destacados con enlaces a la sede electrónica de la OEPM y organismos relacionados.
+
+Normativa y recursos
+
+Listado de leyes nacionales y europeas clave.
+
+Enlaces a bases de datos y jurisprudencia.
+
+Manuales, guías y publicaciones oficiales.
+
+Casos de éxito / ejemplos
+
+Breves historias o ejemplos reales que muestren cómo la protección de PI y la regulación del mercado aportan valor.
+
+Visuales o infografías simples que lo hagan más comprensible.
+
+FAQ (Preguntas frecuentes)
+
+Ejemplo: “¿Tengo que registrar mi obra para que esté protegida?”, “¿Cuánto cuesta registrar una marca?”, “¿Qué pasa si me copian?”.
+
+Respuestas cortas con enlaces a las secciones más completas.
+
+Formulario de contacto
+
+Formulario específico para consultas en esta materia.
+
+Opciones claras: pedir información, solicitar cita o asesoramiento.
+
+🎨 Requisitos de diseño y funcionalidad
+
+Mantener el estilo actual de la web.
+
+Incluir un menú lateral o anclajes que permitan navegar entre apartados.
+
+Usar acordeones / desplegables para normativa extensa y FAQs.
+
+Insertar tablas comparativas (por ejemplo: diferencias entre marca, patente y diseño).
+
+Añadir infografías e iconos que refuercen la comprensión.
+
+Los enlaces externos deben abrirse en nueva pestaña.
+
+Optimización móvil / responsive garantizada.
+
+Posibilidad de que yo pueda actualizar fácilmente textos, enlaces o ejemplos.
+
+Preparar la sección con criterios SEO (palabras clave, subtítulos H2/H3, metadescripciones).

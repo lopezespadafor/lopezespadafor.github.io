@@ -1,0 +1,1171 @@
+<!DOCTYPE html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9"> <![endif]-->
+<!--[if gt IE 8]><!--> <html class="no-js"> <!--<![endif]-->
+        <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title>IBEX 35 - López Espadafor & Asociados</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="description" content="Información en tiempo real del IBEX 35 y análisis de las empresas que lo componen. Asesoramiento fiscal y financiero." />
+        <meta name="keywords" content="ibex 35, bolsa española, mercado de valores, empresas españolas" />
+        <meta name="author" content="López Espadafor & Asociados" />
+
+        <!-- Facebook and Twitter integration -->
+        <meta property="og:title" content="IBEX 35 - López Espadafor & Asociados" />
+        <meta property="og:image" content="images/ChatGPT%20Image%2012%20oct%202025%2C%2012_42_29.png" />
+        <meta property="og:image:alt" content="López-Espadafor & Asociados — Asesoría Fiscal Digital" />
+        <meta property="og:url" content="/ibex35.html" />
+        <meta property="og:site_name" content="López-Espadafor & Asociados" />
+        <meta property="og:description" content="Información en tiempo real del IBEX 35 y análisis de las empresas que lo componen. Asesoramiento fiscal y financiero." />
+
+        <meta name="twitter:card" content="summary" />
+        <meta name="twitter:site" content="@lopezespadafor" />
+        <meta name="twitter:title" content="IBEX 35 - López Espadafor & Asociados" />
+        <meta name="twitter:description" content="Información en tiempo real del IBEX 35 y análisis de las empresas que lo componen. Asesoramiento fiscal y financiero." />
+        <meta name="twitter:image" content="images/ChatGPT%20Image%2012%20oct%202025%2C%2012_42_29.png" />
+
+        <!-- Place favicon.ico and apple-touch-icon.png in the root directory -->
+        <link rel="icon" type="image/png" href="images/ChatGPT%20Image%2012%20oct%202025%2C%2012_42_29.png">
+        <link rel="apple-touch-icon" href="images/ChatGPT%20Image%2012%20oct%202025%2C%2012_42_29.png">
+
+        <link href='https://fonts.googleapis.com/css?family=Work+Sans:400,300,600,400italic,700' rel='stylesheet' type='text/css'>
+        
+        <!-- Animate.css -->
+        <link rel="stylesheet" href="css/animate.css">
+        
+        <!-- Magnific Popup -->
+        <link rel="stylesheet" href="css/magnific-popup.css">
+        <!-- Bootstrap  -->
+        <link rel="stylesheet" href="css/bootstrap.css">
+        <!-- Icomoon Icon Fonts-->
+        <link rel="stylesheet" href="css/icomoon.css">
+        <!-- Theme style  -->
+        <link rel="stylesheet" href="css/style.css">
+        <!-- Global custom styles -->
+        <link rel="stylesheet" href="css/custom-global.css">
+
+        <!-- Modernizr JS -->
+        <script src="js/modernizr-2.6.2.min.js"></script>
+
+        <style>
+                /* IBEX-specific styles only */
+                .ibex-container {
+                        padding: 80px 0;
+                        background: #f8f9fa;
+                }
+                .ibex-header {
+                        text-align: center;
+                        margin-bottom: 60px;
+                }
+                .ibex-header h1 {
+                        font-size: 42px;
+                        font-weight: 700;
+                        color: #0B2A4A;
+                        margin-bottom: 20px;
+                }
+                .ibex-header p {
+                        font-size: 18px;
+                        color: #666;
+                        max-width: 800px;
+                        margin: 0 auto;
+                }
+                .chart-section {
+                        background: white;
+                        padding: 40px;
+                        border-radius: 10px;
+                        box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+                        margin-bottom: 40px;
+                }
+                .chart-section h2 {
+                        font-size: 28px;
+                        font-weight: 600;
+                        color: #0B2A4A;
+                        margin-bottom: 30px;
+                        text-align: center;
+                }
+                .companies-grid {
+                        display: grid;
+                        grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+                        gap: 15px;
+                        margin-top: 30px;
+                }
+                .company-card {
+                        background: white;
+                        padding: 20px;
+                        border-radius: 8px;
+                        box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+                        text-align: center;
+                        transition: transform 0.3s, box-shadow 0.3s;
+                }
+                .company-card:hover {
+                        transform: translateY(-5px);
+                        box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+                }
+                .company-card h3 {
+                        font-size: 16px;
+                        font-weight: 600;
+                        color: #0B2A4A;
+                        margin-bottom: 5px;
+                }
+                .company-card .ticker {
+                        font-size: 14px;
+                        color: #888;
+                }
+                
+                /* Responsive adjustments */
+                @media (max-width: 768px) {
+                        .ibex-header h1 {
+                                font-size: 32px;
+                        }
+                        .chart-section {
+                                padding: 20px;
+                        }
+                        .companies-grid {
+                                grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+                        }
+                }
+
+                /* Financial Glossary Styles */
+                .glossary-section {
+                        background: white;
+                        padding: 50px 40px;
+                        border-radius: 10px;
+                        box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+                        margin-bottom: 40px;
+                }
+                .glossary-section h2 {
+                        font-size: 32px;
+                        font-weight: 700;
+                        color: #0B2A4A;
+                        margin-bottom: 15px;
+                        text-align: center;
+                }
+                .glossary-intro {
+                        text-align: center;
+                        color: #666;
+                        margin-bottom: 40px;
+                        font-size: 16px;
+                }
+                .alphabet-nav {
+                        display: flex;
+                        justify-content: center;
+                        flex-wrap: wrap;
+                        gap: 8px;
+                        margin-bottom: 30px;
+                        padding-bottom: 20px;
+                        border-bottom: 2px solid #e9ecef;
+                }
+                .alphabet-nav a {
+                        display: inline-flex;
+                        align-items: center;
+                        justify-content: center;
+                        width: 38px;
+                        height: 38px;
+                        border-radius: 50%;
+                        background: #f8f9fa;
+                        color: #0B2A4A;
+                        text-decoration: none;
+                        font-weight: 600;
+                        font-size: 14px;
+                        transition: all 0.3s ease;
+                        border: 2px solid transparent;
+                }
+                .alphabet-nav a:hover {
+                        background: #0B2A4A;
+                        color: white;
+                        transform: scale(1.1);
+                        box-shadow: 0 4px 12px rgba(11,42,74,0.2);
+                }
+                .glossary-letter-section {
+                        margin-bottom: 25px;
+                }
+                .glossary-letter-title {
+                        font-size: 28px;
+                        font-weight: 700;
+                        color: #0B2A4A;
+                        margin-bottom: 15px;
+                        padding: 10px 15px;
+                        background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+                        border-left: 4px solid #0B2A4A;
+                        border-radius: 5px;
+                        scroll-margin-top: 100px;
+                }
+                .glossary-term {
+                        margin-bottom: 12px;
+                        border: 1px solid #e9ecef;
+                        border-radius: 8px;
+                        overflow: hidden;
+                        transition: all 0.3s ease;
+                }
+                .glossary-term:hover {
+                        border-color: #0B2A4A;
+                        box-shadow: 0 2px 8px rgba(11,42,74,0.1);
+                }
+                .glossary-term-header {
+                        background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+                        padding: 15px 20px;
+                        cursor: pointer;
+                        display: flex;
+                        justify-content: space-between;
+                        align-items: center;
+                        transition: all 0.3s ease;
+                        user-select: none;
+                }
+                .glossary-term-header:hover {
+                        background: linear-gradient(135deg, #e3f2fd 0%, #f8f9fa 100%);
+                }
+                .glossary-term-header.active {
+                        background: linear-gradient(135deg, #0B2A4A 0%, #164872 100%);
+                        color: white;
+                }
+                .glossary-term-name {
+                        font-weight: 700;
+                        font-size: 17px;
+                        color: #0B2A4A;
+                        transition: color 0.3s ease;
+                }
+                .glossary-term-header.active .glossary-term-name {
+                        color: white;
+                }
+                .glossary-term-icon {
+                        font-size: 20px;
+                        font-weight: bold;
+                        transition: transform 0.3s ease;
+                        color: #0B2A4A;
+                }
+                .glossary-term-header.active .glossary-term-icon {
+                        transform: rotate(45deg);
+                        color: white;
+                }
+                .glossary-term-content {
+                        max-height: 0;
+                        overflow: hidden;
+                        transition: max-height 0.4s ease, padding 0.4s ease;
+                        background: white;
+                }
+                .glossary-term-content.active {
+                        max-height: 800px;
+                        padding: 20px;
+                        border-top: 2px solid #e9ecef;
+                }
+                .glossary-term-definition {
+                        color: #495057;
+                        line-height: 1.8;
+                        font-size: 15px;
+                }
+                .search-glossary {
+                        width: 100%;
+                        padding: 15px 20px;
+                        border: 2px solid #e9ecef;
+                        border-radius: 25px;
+                        font-size: 16px;
+                        margin-bottom: 30px;
+                        transition: all 0.3s ease;
+                        outline: none;
+                }
+                .search-glossary:focus {
+                        border-color: #0B2A4A;
+                        box-shadow: 0 0 0 3px rgba(11,42,74,0.1);
+                }
+                @media (max-width: 768px) {
+                        .glossary-section {
+                                padding: 30px 20px;
+                        }
+                        .glossary-section h2 {
+                                font-size: 26px;
+                        }
+                        .alphabet-nav {
+                                gap: 5px;
+                        }
+                        .alphabet-nav a {
+                                width: 32px;
+                                height: 32px;
+                                font-size: 13px;
+                        }
+                        .glossary-term-header {
+                                padding: 12px 15px;
+                        }
+                        .glossary-term-name {
+                                font-size: 15px;
+                        }
+                }
+
+                /* Mobile navigation panel - estilos específicos para centrar en móvil */
+                @media screen and (max-width: 768px) {
+                        .mobile-nav-panel {
+                                top: 0 !important;
+                                left: 0 !important;
+                                right: 0 !important;
+                                bottom: auto !important;
+                                transform: none !important;
+                                min-width: 100vw;
+                                max-width: 100vw;
+                                border-radius: 0 0 14px 14px;
+                                box-shadow: 0 8px 32px rgba(0,0,0,0.18);
+                                padding: 80px 20px 20px 20px;
+                                align-items: center;
+                                justify-content: center;
+                                animation: none !important;
+                                transition: none !important;
+                        }
+                        .mobile-nav-panel.show {
+                                display: flex !important;
+                        }
+                        .mobile-nav-panel a {
+                                font-size: 1.25rem !important;
+                        }
+                }
+
+                .mobile-nav-panel {
+                        background: #111 !important;
+                        justify-content: center !important;
+                        align-items: center !important;
+                }
+        </style>
+
+        </head>
+        <body>
+        
+        <div class="language-selector" id="languageSelector">
+          <button class="lang-btn" data-lang="es" aria-label="Español">🇪🇸</button>
+          <button class="lang-btn" data-lang="en" aria-label="English">🇬🇧</button>
+          <button class="lang-btn" data-lang="zh" aria-label="Chinese">🇨🇳</button>
+          <button class="lang-btn" data-lang="ar" aria-label="Arabic">🇸🇦</button>
+        </div>
+
+        <div id="fh5co-wrap">
+                <header id="fh5co-header" role="banner">
+                        <div class="container">
+                                <nav class="fh5co-main-nav">
+                                        <!-- Mobile hamburger button -->
+                                        <button class="minimal-nav-btn" id="minimalNavBtn" aria-label="Abrir menú" type="button" tabindex="0">
+                                                <span style="display:inline-block;width:28px;height:28px;position:relative;">
+                                                        <span style="position:absolute;top:6px;left:0;width:100%;height:4px;background:#0B2A4A;border-radius:2px;"></span>
+                                                        <span style="position:absolute;top:12px;left:0;width:100%;height:4px;background:#0B2A4A;border-radius:2px;"></span>
+                                                        <span style="position:absolute;top:18px;left:0;width:100%;height:4px;background:#0B2A4A;border-radius:2px;"></span>
+                                                </span>
+                                        </button>
+                                        <!-- Panel de navegación móvil unificado -->
+                                        <div class="mobile-nav-panel" id="mobileNavPanel" role="menu" aria-hidden="true">
+                                                <a href="index.html">Inicio</a>
+                                                <a href="services.html">Servicios</a>
+                                                <a href="about.html">Sobre Nosotros</a>
+                                                <a href="propiedad-industrial.html">Propiedad Industrial</a>
+                                                <a href="letras-de-cambio.html">Letra de Cambio</a>
+                                                <a href="ibex35.html">IBEX 35</a>
+                                                <a href="contact.html">Contacto</a>
+                                                <span class="mobile-nav-close" id="mobileNavClose" tabindex="0">&#10005;</span>
+                                        </div>
+                                        <div class="collapse navbar-collapse" id="navbarNav" aria-hidden="false">
+                                                <ul>
+                                                        <li><a href="index.html" data-i18n="nav_home"><span>Inicio</span></a></li>
+                                                        <li><a href="services.html" data-i18n="nav_services"><span>Servicios</span></a></li>
+                                                        <li><a href="about.html" data-i18n="nav_about"><span>Sobre Nosotros</span></a></li>
+                                                        <li><a href="propiedad-industrial.html" data-i18n="nav_ip"><span>Propiedad Industrial</span></a></li>
+                                                        <li><a href="letras-de-cambio.html" data-i18n="nav_letras"><span>Letra de Cambio</span></a></li>
+                                                        <li class="fh5co-active"><a href="ibex35.html" data-i18n="nav_ibex"><span>IBEX 35</span></a></li>
+                                                        <li><a href="contact.html" data-i18n="nav_contact"><span>Contacto</span></a></li>
+                                                </ul>
+                                        </div>
+                                </nav>
+                        </div>
+                </header>
+
+        <!-- Hero Section -->
+        <div class="fh5co-hero" style="background-image: url('images/hero_1.jpg');" data-stellar-background-ratio="0.5">
+                <div class="overlay"></div>
+                <div class="container">
+                        <div class="row">
+                                <div class="col-md-8 col-md-offset-2 text-center fh5co-table">
+                                        <div class="fh5co-intro fh5co-table-cell">
+                                                <h1 class="text-center" data-i18n="ibex_hero_title">IBEX 35</h1>
+                                                <p data-i18n="ibex_hero_subtitle">Información en tiempo real del principal índice bursátil español y las 35 empresas que lo componen</p>
+                                        </div>
+                                </div>
+                        </div>
+                </div>
+        </div>
+        <!-- END Hero Section -->
+
+        <div class="ibex-container">
+                <div class="container">
+                        <div class="ibex-header">
+                                <h1 data-i18n="ibex_main_title">IBEX 35 - Bolsa Española</h1>
+                                <p data-i18n="ibex_main_description">El IBEX 35 es el principal índice bursátil de referencia de la bolsa española. Está compuesto por las 35 empresas con mayor liquidez que cotizan en el mercado continuo de las cuatro bolsas españolas.</p>
+                        </div>
+
+                        <!-- Main IBEX 35 Chart -->
+                        <div class="chart-section">
+                                <h2 data-i18n="ibex_chart_title">Índice IBEX 35 en Tiempo Real</h2>
+                                <!-- TradingView Widget BEGIN -->
+                                <div id="tv_ibex" class="tradingview-widget-container"></div>
+                                <script>
+                                (function(){
+                                        var config = {
+                                                symbols: [["BME:IBC|1D"]],
+                                                chartOnly: false,
+                                                width: "100%",
+                                                height: 500,
+                                                locale: "es",
+                                                colorTheme: "light",
+                                                autosize: false,
+                                                showVolume: true,
+                                                showMA: false,
+                                                hideDateRanges: false,
+                                                hideMarketStatus: false,
+                                                hideSymbolLogo: false,
+                                                scalePosition: "right",
+                                                scaleMode: "Normal",
+                                                fontFamily: "-apple-system, BlinkMacSystemFont, Trebuchet MS, Roboto, Ubuntu, sans-serif",
+                                                fontSize: "10",
+                                                noTimeScale: false,
+                                                valuesTracking: "1",
+                                                changeMode: "price-and-percent",
+                                                chartType: "area",
+                                                maLineColor: "#2962FF",
+                                                maLineWidth: 1,
+                                                maLength: 9,
+                                                lineWidth: 2,
+                                                lineType: 0,
+                                                dateRanges: ["1d|1","1m|30","3m|60","12m|1D","60m|1W","all|1M"]
+                                        };
+                                        var container = document.getElementById('tv_ibex');
+                                        var s = document.createElement('script');
+                                        s.src = 'https://s3.tradingview.com/external-embedding/embed-widget-symbol-overview.js';
+                                        s.async = true;
+                                        s.onload = function(){
+                                                try {
+                                                        if (window.TradingView && typeof window.TradingView.widget === 'function') {
+                                                                window.TradingView.widget(Object.assign({container_id: 'tv_ibex'}, config));
+                                                        }
+                                                } catch(e) { console.warn('TradingView init error', e); }
+                                        };
+                                        container.appendChild(s);
+                                })();
+                                </script>
+                                <!-- TradingView Widget END -->
+                        </div>
+
+                        <!-- Information Box -->
+                        <div class="info-box">
+                                <h3 data-i18n="ibex_info_title">¿Qué es el IBEX 35?</h3>
+                                <p data-i18n="ibex_info_description">El IBEX 35 es el índice oficial del mercado continuo de la Bolsa española. Se calcula, supervisa y publica por Bolsas y Mercados Españoles (BME), la sociedad que integra todas las bolsas de valores y sistemas financieros en España. Este índice se compone de las 35 compañías con mayor liquidez que cotizan en el Sistema de Interconexión Bursátil Electrónico (SIBE) en las cuatro Bolsas españolas (Madrid, Barcelona, Bilbao y Valencia).</p>
+                        </div>
+
+                        <!-- Top Companies Charts -->
+                        <div class="chart-section">
+                                <h2 data-i18n="ibex_top_companies">Principales Empresas del IBEX 35</h2>
+                                
+                                <!-- TradingView Market Overview Widget BEGIN -->
+                                <div id="tv_market" class="tradingview-widget-container"></div>
+                                <script>
+                                (function(){
+                                        var config = {
+                                                width: "100%",
+                                                height: 600,
+                                                symbolsGroups: [
+                                                        {
+                                                                name: "Principales Empresas",
+                                                                originalName: "Indices",
+                                                                symbols: [
+                                                                        {name: "BME:ITX", displayName: "Inditex"},
+                                                                        {name: "BME:IBE", displayName: "Iberdrola"},
+                                                                        {name: "BME:SAN", displayName: "Banco Santander"},
+                                                                        {name: "BME:BBVA", displayName: "BBVA"},
+                                                                        {name: "BME:TEF", displayName: "Telefónica"},
+                                                                        {name: "BME:REP", displayName: "Repsol"},
+                                                                        {name: "BME:CABK", displayName: "CaixaBank"},
+                                                                        {name: "BME:ACS", displayName: "ACS"},
+                                                                        {name: "BME:FER", displayName: "Ferrovial"},
+                                                                        {name: "BME:AMS", displayName: "Amadeus"}
+                                                                ]
+                                                        }
+                                                ],
+                                                showSymbolLogo: true,
+                                                isTransparent: false,
+                                                colorTheme: "light",
+                                                locale: "es"
+                                        };
+                                        var container = document.getElementById('tv_market');
+                                        var s = document.createElement('script');
+                                        s.src = 'https://s3.tradingview.com/external-embedding/embed-widget-market-quotes.js';
+                                        s.async = true;
+                                        s.onload = function(){
+                                                try {
+                                                        if (window.TradingView && typeof window.TradingView.widget === 'function') {
+                                                                window.TradingView.widget(Object.assign({container_id: 'tv_market'}, config));
+                                                        }
+                                                } catch(e) { console.warn('TradingView market init error', e); }
+                                        };
+                                        container.appendChild(s);
+                                })();
+                                </script>
+                                <!-- TradingView Market Overview Widget END -->
+                        </div>
+
+                        <!-- Complete List of IBEX 35 Companies -->
+                        <div class="chart-section">
+                                <h2 data-i18n="ibex_all_companies">Las 35 Empresas del IBEX 35</h2>
+                                <div class="companies-grid">
+                                        <div class="company-card">
+                                                <h3>Acciona</h3>
+                                                <p class="ticker">ANA.MC</p>
+                                        </div>
+                                        <div class="company-card">
+                                                <h3>ACS</h3>
+                                                <p class="ticker">ACS.MC</p>
+                                        </div>
+                                        <div class="company-card">
+                                                <h3>Acerinox</h3>
+                                                <p class="ticker">ACX.MC</p>
+                                        </div>
+                                        <div class="company-card">
+                                                <h3>AENA</h3>
+                                                <p class="ticker">AENA.MC</p>
+                                        </div>
+                                        <div class="company-card">
+                                                <h3>Amadeus</h3>
+                                                <p class="ticker">AMS.MC</p>
+                                        </div>
+                                        <div class="company-card">
+                                                <h3>ArcelorMittal</h3>
+                                                <p class="ticker">MTS.MC</p>
+                                        </div>
+                                        <div class="company-card">
+                                                <h3>Banco Sabadell</h3>
+                                                <p class="ticker">SAB.MC</p>
+                                        </div>
+                                        <div class="company-card">
+                                                <h3>Banco Santander</h3>
+                                                <p class="ticker">SAN.MC</p>
+                                        </div>
+                                        <div class="company-card">
+                                                <h3>Bankinter</h3>
+                                                <p class="ticker">BKT.MC</p>
+                                        </div>
+                                        <div class="company-card">
+                                                <h3>BBVA</h3>
+                                                <p class="ticker">BBVA.MC</p>
+                                        </div>
+                                        <div class="company-card">
+                                                <h3>CaixaBank</h3>
+                                                <p class="ticker">CABK.MC</p>
+                                        </div>
+                                        <div class="company-card">
+                                                <h3>Cellnex</h3>
+                                                <p class="ticker">CLNX.MC</p>
+                                        </div>
+                                        <div class="company-card">
+                                                <h3>Enagás</h3>
+                                                <p class="ticker">ENG.MC</p>
+                                        </div>
+                                        <div class="company-card">
+                                                <h3>Endesa</h3>
+                                                <p class="ticker">ELE.MC</p>
+                                        </div>
+                                        <div class="company-card">
+                                                <h3>Ferrovial</h3>
+                                                <p class="ticker">FER.MC</p>
+                                        </div>
+                                        <div class="company-card">
+                                                <h3>Fluidra</h3>
+                                                <p class="ticker">FDR.MC</p>
+                                        </div>
+                                        <div class="company-card">
+                                                <h3>Grifols</h3>
+                                                <p class="ticker">GRF.MC</p>
+                                        </div>
+                                        <div class="company-card">
+                                                <h3>IAG</h3>
+                                                <p class="ticker">IAG.MC</p>
+                                        </div>
+                                        <div class="company-card">
+                                                <h3>Iberdrola</h3>
+                                                <p class="ticker">IBE.MC</p>
+                                        </div>
+                                        <div class="company-card">
+                                                <h3>Inditex</h3>
+                                                <p class="ticker">ITX.MC</p>
+                                        </div>
+                                        <div class="company-card">
+                                                <h3>Indra</h3>
+                                                <p class="ticker">IDR.MC</p>
+                                        </div>
+                                        <div class="company-card">
+                                                <h3>Mapfre</h3>
+                                                <p class="ticker">MAP.MC</p>
+                                        </div>
+                                        <div class="company-card">
+                                                <h3>Merlin Properties</h3>
+                                                <p class="ticker">MRL.MC</p>
+                                        </div>
+                                        <div class="company-card">
+                                                <h3>Naturgy</h3>
+                                                <p class="ticker">NTGY.MC</p>
+                                        </div>
+                                        <div class="company-card">
+                                                <h3>PharmaMar</h3>
+                                                <p class="ticker">PHM.MC</p>
+                                        </div>
+                                        <div class="company-card">
+                                                <h3>Redeia</h3>
+                                                <p class="ticker">RED.MC</p>
+                                        </div>
+                                        <div class="company-card">
+                                                <h3>Repsol</h3>
+                                                <p class="ticker">REP.MC</p>
+                                        </div>
+                                        <div class="company-card">
+                                                <h3>Rovi</h3>
+                                                <p class="ticker">ROVI.MC</p>
+                                        </div>
+                                        <div class="company-card">
+                                                <h3>Sabadell</h3>
+                                                <p class="ticker">SAB.MC</p>
+                                        </div>
+                                        <div class="company-card">
+                                                <h3>Sacyr</h3>
+                                                <p class="ticker">SCYR.MC</p>
+                                        </div>
+                                        <div class="company-card">
+                                                <h3>Solaria</h3>
+                                                <p class="ticker">SLR.MC</p>
+                                        </div>
+                                        <div class="company-card">
+                                                <h3>Telefónica</h3>
+                                                <p class="ticker">TEF.MC</p>
+                                        </div>
+                                        <div class="company-card">
+                                                <h3>Unicaja Banco</h3>
+                                                <p class="ticker">UNI.MC</p>
+                                        </div>
+                                </div>
+                        </div>
+
+                        <!-- Additional Information -->
+                        <div class="info-box">
+                                <h3 data-i18n="ibex_disclaimer_title">Aviso Legal</h3>
+                                <p data-i18n="ibex_disclaimer_text">Los datos mostrados son únicamente con fines informativos y no constituyen asesoramiento financiero ni recomendación de inversión. Los precios y valores pueden sufrir variaciones. Para asesoramiento financiero personalizado, consulte con un profesional cualificado.</p>
+                        </div>
+
+                        <!-- Financial Glossary Section -->
+                        <div class="glossary-section" id="glossary">
+                                <h2>📚 Glosario de Conceptos Financieros</h2>
+                                <p class="glossary-intro">Encuentra definiciones claras de los términos más importantes del mundo de la inversión y la bolsa</p>
+                                
+                                <input type="text" class="search-glossary" id="searchGlossary" placeholder="🔍 Buscar término financiero...">
+                                
+                                <!-- Alphabet Navigation -->
+                                <div class="alphabet-nav">
+                                        <a href="#glossary-A">A</a>
+                                        <a href="#glossary-B">B</a>
+                                        <a href="#glossary-C">C</a>
+                                        <a href="#glossary-D">D</a>
+                                        <a href="#glossary-E">E</a>
+                                        <a href="#glossary-F">F</a>
+                                        <a href="#glossary-I">I</a>
+                                        <a href="#glossary-L">L</a>
+                                        <a href="#glossary-M">M</a>
+                                        <a href="#glossary-O">O</a>
+                                        <a href="#glossary-P">P</a>
+                                        <a href="#glossary-R">R</a>
+                                        <a href="#glossary-V">V</a>
+                                </div>
+
+                                <!-- Letter A -->
+                                <div class="glossary-letter-section" id="glossary-A">
+                                        <h3 class="glossary-letter-title">A</h3>
+                                        
+                                        <div class="glossary-term" data-term="accion">
+                                                <div class="glossary-term-header">
+                                                        <span class="glossary-term-name">Acción</span>
+                                                        <span class="glossary-term-icon">+</span>
+                                                </div>
+                                                <div class="glossary-term-content">
+                                                        <p class="glossary-term-definition">Título valor que representa una parte alícuota del capital social de una empresa. Otorga a su titular la condición de socio, con derechos económicos (participar en los beneficios) y políticos (voto en juntas).</p>
+                                                </div>
+                                        </div>
+
+                                        <div class="glossary-term" data-term="accionista">
+                                                <div class="glossary-term-header">
+                                                        <span class="glossary-term-name">Accionista</span>
+                                                        <span class="glossary-term-icon">+</span>
+                                                </div>
+                                                <div class="glossary-term-content">
+                                                        <p class="glossary-term-definition">Persona física o jurídica propietaria de acciones de una sociedad. Los accionistas son los dueños de la empresa en proporción a su participación en el capital social.</p>
+                                                </div>
+                                        </div>
+
+                                        <div class="glossary-term" data-term="activo">
+                                                <div class="glossary-term-header">
+                                                        <span class="glossary-term-name">Activo</span>
+                                                        <span class="glossary-term-icon">+</span>
+                                                </div>
+                                                <div class="glossary-term-content">
+                                                        <p class="glossary-term-definition">Cualquier bien o derecho con valor económico que posee una empresa o persona. En el mercado financiero, se refiere a instrumentos de inversión como acciones, bonos, fondos, inmuebles, etc.</p>
+                                                </div>
+                                        </div>
+
+                                        <div class="glossary-term" data-term="apalancamiento">
+                                                <div class="glossary-term-header">
+                                                        <span class="glossary-term-name">Apalancamiento</span>
+                                                        <span class="glossary-term-icon">+</span>
+                                                </div>
+                                                <div class="glossary-term-content">
+                                                        <p class="glossary-term-definition">Uso de deuda o capital prestado para financiar inversiones, con el objetivo de multiplicar la rentabilidad potencial. Aumenta tanto las ganancias como las pérdidas, incrementando el riesgo de la operación.</p>
+                                                </div>
+                                        </div>
+                                </div>
+
+                                <!-- Letter B -->
+                                <div class="glossary-letter-section" id="glossary-B">
+                                        <h3 class="glossary-letter-title">B</h3>
+                                        
+                                        <div class="glossary-term" data-term="benchmark">
+                                                <div class="glossary-term-header">
+                                                        <span class="glossary-term-name">Benchmark</span>
+                                                        <span class="glossary-term-icon">+</span>
+                                                </div>
+                                                <div class="glossary-term-content">
+                                                        <p class="glossary-term-definition">Índice de referencia utilizado para comparar y medir el rendimiento de una cartera de inversión. Por ejemplo, el IBEX 35 es el benchmark principal de la bolsa española.</p>
+                                                </div>
+                                        </div>
+
+                                        <div class="glossary-term" data-term="bolsa">
+                                                <div class="glossary-term-header">
+                                                        <span class="glossary-term-name">Bolsa de Valores</span>
+                                                        <span class="glossary-term-icon">+</span>
+                                                </div>
+                                                <div class="glossary-term-content">
+                                                        <p class="glossary-term-definition">Mercado organizado donde se negocian valores mobiliarios (acciones, bonos, etc.). Facilita la compra y venta de estos instrumentos financieros entre inversores, proporcionando liquidez y transparencia.</p>
+                                                </div>
+                                        </div>
+
+                                        <div class="glossary-term" data-term="bono">
+                                                <div class="glossary-term-header">
+                                                        <span class="glossary-term-name">Bono</span>
+                                                        <span class="glossary-term-icon">+</span>
+                                                </div>
+                                                <div class="glossary-term-content">
+                                                        <p class="glossary-term-definition">Título de deuda emitido por una empresa o gobierno que se compromete a devolver el capital prestado más un interés en un plazo determinado. Es un instrumento de renta fija.</p>
+                                                </div>
+                                        </div>
+                                </div>
+
+                                <!-- Letter C -->
+                                <div class="glossary-letter-section" id="glossary-C">
+                                        <h3 class="glossary-letter-title">C</h3>
+                                        
+                                        <div class="glossary-term" data-term="capitalizacion">
+                                                <div class="glossary-term-header">
+                                                        <span class="glossary-term-name">Capitalización Bursátil</span>
+                                                        <span class="glossary-term-icon">+</span>
+                                                </div>
+                                                <div class="glossary-term-content">
+                                                        <p class="glossary-term-definition">Valor total de mercado de una empresa que cotiza en bolsa, calculado multiplicando el precio de la acción por el número total de acciones en circulación. Indica el tamaño de la compañía según el mercado.</p>
+                                                </div>
+                                        </div>
+
+                                        <div class="glossary-term" data-term="cartera">
+                                                <div class="glossary-term-header">
+                                                        <span class="glossary-term-name">Cartera de Inversión</span>
+                                                        <span class="glossary-term-icon">+</span>
+                                                </div>
+                                                <div class="glossary-term-content">
+                                                        <p class="glossary-term-definition">Conjunto de activos financieros (acciones, bonos, fondos, etc.) que posee un inversor. La diversificación de la cartera es clave para gestionar el riesgo.</p>
+                                                </div>
+                                        </div>
+
+                                        <div class="glossary-term" data-term="cotizacion">
+                                                <div class="glossary-term-header">
+                                                        <span class="glossary-term-name">Cotización</span>
+                                                        <span class="glossary-term-icon">+</span>
+                                                </div>
+                                                <div class="glossary-term-content">
+                                                        <p class="glossary-term-definition">Precio al que se negocia un activo financiero en un momento determinado en el mercado. Varía según la oferta y demanda de ese activo.</p>
+                                                </div>
+                                        </div>
+                                </div>
+
+                                <!-- Letter D -->
+                                <div class="glossary-letter-section" id="glossary-D">
+                                        <h3 class="glossary-letter-title">D</h3>
+                                        
+                                        <div class="glossary-term" data-term="dividendo">
+                                                <div class="glossary-term-header">
+                                                        <span class="glossary-term-name">Dividendo</span>
+                                                        <span class="glossary-term-icon">+</span>
+                                                </div>
+                                                <div class="glossary-term-content">
+                                                        <p class="glossary-term-definition">Parte del beneficio de una empresa que se distribuye entre sus accionistas. Puede pagarse en efectivo o en forma de nuevas acciones. Es una de las formas principales de retribuir al accionista.</p>
+                                                </div>
+                                        </div>
+
+                                        <div class="glossary-term" data-term="diversificacion">
+                                                <div class="glossary-term-header">
+                                                        <span class="glossary-term-name">Diversificación</span>
+                                                        <span class="glossary-term-icon">+</span>
+                                                </div>
+                                                <div class="glossary-term-content">
+                                                        <p class="glossary-term-definition">Estrategia de inversión que consiste en distribuir el capital entre diferentes activos, sectores o mercados para reducir el riesgo. El principio es "no poner todos los huevos en la misma cesta".</p>
+                                                </div>
+                                        </div>
+                                </div>
+
+                                <!-- Letter E -->
+                                <div class="glossary-letter-section" id="glossary-E">
+                                        <h3 class="glossary-letter-title">E</h3>
+                                        
+                                        <div class="glossary-term" data-term="etf">
+                                                <div class="glossary-term-header">
+                                                        <span class="glossary-term-name">ETF (Exchange Traded Fund)</span>
+                                                        <span class="glossary-term-icon">+</span>
+                                                </div>
+                                                <div class="glossary-term-content">
+                                                        <p class="glossary-term-definition">Fondo de inversión cotizado que replica el comportamiento de un índice bursátil. Se negocia en bolsa como una acción, ofreciendo diversificación, liquidez y bajas comisiones.</p>
+                                                </div>
+                                        </div>
+                                </div>
+
+                                <!-- Letter F -->
+                                <div class="glossary-letter-section" id="glossary-F">
+                                        <h3 class="glossary-letter-title">F</h3>
+                                        
+                                        <div class="glossary-term" data-term="fondo-inversion">
+                                                <div class="glossary-term-header">
+                                                        <span class="glossary-term-name">Fondo de Inversión</span>
+                                                        <span class="glossary-term-icon">+</span>
+                                                </div>
+                                                <div class="glossary-term-content">
+                                                        <p class="glossary-term-definition">Patrimonio formado por las aportaciones de múltiples inversores que se gestiona de forma conjunta por profesionales. Permite acceder a carteras diversificadas con inversiones iniciales pequeñas.</p>
+                                                </div>
+                                        </div>
+                                </div>
+
+                                <!-- Letter I -->
+                                <div class="glossary-letter-section" id="glossary-I">
+                                        <h3 class="glossary-letter-title">I</h3>
+                                        
+                                        <div class="glossary-term" data-term="indice-bursatil">
+                                                <div class="glossary-term-header">
+                                                        <span class="glossary-term-name">Índice Bursátil</span>
+                                                        <span class="glossary-term-icon">+</span>
+                                                </div>
+                                                <div class="glossary-term-content">
+                                                        <p class="glossary-term-definition">Indicador que mide la evolución de un conjunto representativo de acciones en un mercado. Ejemplos: IBEX 35 (España), S&P 500 (EE.UU.), FTSE 100 (Reino Unido). Sirve como termómetro del mercado.</p>
+                                                </div>
+                                        </div>
+
+                                        <div class="glossary-term" data-term="ipc">
+                                                <div class="glossary-term-header">
+                                                        <span class="glossary-term-name">IPC (Índice de Precios al Consumo)</span>
+                                                        <span class="glossary-term-icon">+</span>
+                                                </div>
+                                                <div class="glossary-term-content">
+                                                        <p class="glossary-term-definition">Indicador que mide la variación de los precios de una cesta de bienes y servicios representativos. Se utiliza para calcular la inflación y su impacto en el poder adquisitivo.</p>
+                                                </div>
+                                        </div>
+                                </div>
+
+                                <!-- Letter L -->
+                                <div class="glossary-letter-section" id="glossary-L">
+                                        <h3 class="glossary-letter-title">L</h3>
+                                        
+                                        <div class="glossary-term" data-term="liquidez">
+                                                <div class="glossary-term-header">
+                                                        <span class="glossary-term-name">Liquidez</span>
+                                                        <span class="glossary-term-icon">+</span>
+                                                </div>
+                                                <div class="glossary-term-content">
+                                                        <p class="glossary-term-definition">Facilidad con la que un activo puede convertirse en efectivo sin pérdida significativa de valor. Las acciones del IBEX 35 son muy líquidas porque se compran y venden fácilmente.</p>
+                                                </div>
+                                        </div>
+                                </div>
+
+                                <!-- Letter M -->
+                                <div class="glossary-letter-section" id="glossary-M">
+                                        <h3 class="glossary-letter-title">M</h3>
+                                        
+                                        <div class="glossary-term" data-term="mercado-alcista">
+                                                <div class="glossary-term-header">
+                                                        <span class="glossary-term-name">Mercado Alcista (Bull Market)</span>
+                                                        <span class="glossary-term-icon">+</span>
+                                                </div>
+                                                <div class="glossary-term-content">
+                                                        <p class="glossary-term-definition">Situación en la que los precios de los activos financieros tienden a subir de forma sostenida. Se caracteriza por el optimismo de los inversores y expectativas positivas sobre la economía.</p>
+                                                </div>
+                                        </div>
+
+                                        <div class="glossary-term" data-term="mercado-bajista">
+                                                <div class="glossary-term-header">
+                                                        <span class="glossary-term-name">Mercado Bajista (Bear Market)</span>
+                                                        <span class="glossary-term-icon">+</span>
+                                                </div>
+                                                <div class="glossary-term-content">
+                                                        <p class="glossary-term-definition">Situación en la que los precios de los activos financieros tienden a bajar de forma prolongada. Refleja pesimismo en el mercado y expectativas negativas sobre la economía.</p>
+                                                </div>
+                                        </div>
+                                </div>
+
+                                <!-- Letter O -->
+                                <div class="glossary-letter-section" id="glossary-O">
+                                        <h3 class="glossary-letter-title">O</h3>
+                                        
+                                        <div class="glossary-term" data-term="opa">
+                                                <div class="glossary-term-header">
+                                                        <span class="glossary-term-name">OPA (Oferta Pública de Adquisición)</span>
+                                                        <span class="glossary-term-icon">+</span>
+                                                </div>
+                                                <div class="glossary-term-content">
+                                                        <p class="glossary-term-definition">Operación por la cual una persona o entidad hace una oferta pública para comprar acciones de una sociedad cotizada, con el objetivo de hacerse con su control o con un porcentaje significativo de su capital.</p>
+                                                </div>
+                                        </div>
+                                </div>
+
+                                <!-- Letter P -->
+                                <div class="glossary-letter-section" id="glossary-P">
+                                        <h3 class="glossary-letter-title">P</h3>
+                                        
+                                        <div class="glossary-term" data-term="per">
+                                                <div class="glossary-term-header">
+                                                        <span class="glossary-term-name">PER (Price Earnings Ratio)</span>
+                                                        <span class="glossary-term-icon">+</span>
+                                                </div>
+                                                <div class="glossary-term-content">
+                                                        <p class="glossary-term-definition">Ratio que compara el precio de una acción con sus beneficios por acción. Indica cuántas veces el precio de la acción contiene al beneficio, y se utiliza para valorar si una acción está cara o barata.</p>
+                                                </div>
+                                        </div>
+
+                                        <div class="glossary-term" data-term="plusvalia">
+                                                <div class="glossary-term-header">
+                                                        <span class="glossary-term-name">Plusvalía</span>
+                                                        <span class="glossary-term-icon">+</span>
+                                                </div>
+                                                <div class="glossary-term-content">
+                                                        <p class="glossary-term-definition">Ganancia obtenida por la diferencia entre el precio de compra y el precio de venta de un activo. En inversiones, es el beneficio patrimonial sujeto a tributación.</p>
+                                                </div>
+                                        </div>
+
+                                        <div class="glossary-term" data-term="portafolio">
+                                                <div class="glossary-term-header">
+                                                        <span class="glossary-term-name">Portafolio (Portfolio)</span>
+                                                        <span class="glossary-term-icon">+</span>
+                                                </div>
+                                                <div class="glossary-term-content">
+                                                        <p class="glossary-term-definition">Conjunto de inversiones en diferentes activos financieros que posee un inversor. Sinónimo de cartera de inversión.</p>
+                                                </div>
+                                        </div>
+                                </div>
+
+                                <!-- Letter R -->
+                                <div class="glossary-letter-section" id="glossary-R">
+                                        <h3 class="glossary-letter-title">R</h3>
+                                        
+                                        <div class="glossary-term" data-term="rentabilidad">
+                                                <div class="glossary-term-header">
+                                                        <span class="glossary-term-name">Rentabilidad</span>
+                                                        <span class="glossary-term-icon">+</span>
+                                                </div>
+                                                <div class="glossary-term-content">
+                                                        <p class="glossary-term-definition">Beneficio que genera una inversión en relación al capital invertido, expresado habitualmente en porcentaje anual. Es el retorno de la inversión (ROI).</p>
+                                                </div>
+                                        </div>
+
+                                        <div class="glossary-term" data-term="riesgo">
+                                                <div class="glossary-term-header">
+                                                        <span class="glossary-term-name">Riesgo Financiero</span>
+                                                        <span class="glossary-term-icon">+</span>
+                                                </div>
+                                                <div class="glossary-term-content">
+                                                        <p class="glossary-term-definition">Probabilidad de que una inversión no genere la rentabilidad esperada o incluso ocasione pérdidas. Mayor riesgo generalmente implica mayor rentabilidad potencial.</p>
+                                                </div>
+                                        </div>
+                                </div>
+
+                                <!-- Letter V -->
+                                <div class="glossary-letter-section" id="glossary-V">
+                                        <h3 class="glossary-letter-title">V</h3>
+                                        
+                                        <div class="glossary-term" data-term="volatilidad">
+                                                <div class="glossary-term-header">
+                                                        <span class="glossary-term-name">Volatilidad</span>
+                                                        <span class="glossary-term-icon">+</span>
+                                                </div>
+                                                <div class="glossary-term-content">
+                                                        <p class="glossary-term-definition">Medida de la variabilidad del precio de un activo en un período de tiempo. Alta volatilidad indica grandes fluctuaciones de precio, lo que implica mayor riesgo pero también mayores oportunidades de ganancia.</p>
+                                                </div>
+                                        </div>
+
+                                        <div class="glossary-term" data-term="volumen">
+                                                <div class="glossary-term-header">
+                                                        <span class="glossary-term-name">Volumen de Negociación</span>
+                                                        <span class="glossary-term-icon">+</span>
+                                                </div>
+                                                <div class="glossary-term-content">
+                                                        <p class="glossary-term-definition">Cantidad total de acciones u otros activos que se han negociado en un período determinado. Un alto volumen indica mayor liquidez e interés en el activo.</p>
+                                                </div>
+                                        </div>
+                                </div>
+
+                        </div>
+                        <!-- End Financial Glossary Section -->
+
+                </div>
+        </div>
+
+        <!-- Footer -->
+        <footer id="fh5co-footer">
+                <div class="container">
+                        <div class="row">
+                                <div class="col-md-4">
+                                        <h3 data-i18n="footer_about_title">Sobre Nosotros</h3>
+                                        <p data-i18n="footer_about">López-Espadafor & Asociados ofrece asesoría fiscal moderna y clara para autónomos, empresas y particulares. Un equipo joven que simplifica tu fiscalidad y te ayuda a tomar el control.</p>
+                                </div>
+                                <div class="col-md-3 col-md-push-1">
+                                        <h3>Enlaces</h3>
+                                        <ul>
+                                                <li><a href="index.html" data-i18n="nav_home">Inicio</a></li>
+                                                <li><a href="services.html" data-i18n="nav_services">Servicios</a></li>
+                                                <li><a href="propiedad-industrial.html" data-i18n="nav_ip">Propiedad Industrial</a></li>
+                                                <li><a href="letras-de-cambio.html" data-i18n="nav_letras">Letra de Cambio</a></li>
+                                                <li><a href="ibex35.html" data-i18n="nav_ibex">IBEX 35</a></li>
+                                                <li><a href="contact.html" data-i18n="nav_contact">Contacto</a></li>
+                                        </ul>
+                                </div>
+                                <div class="col-md-3 col-md-push-1">
+                                        <h3 data-i18n="nav_contact">Contacto</h3>
+                                        <ul>
+                                                <li><a href="mailto:lopezespadaforasociados@gmail.com">lopezespadaforasociados@gmail.com</a></li>
+                                                <li><a href="tel:+34617125393">+34 617 125 393</a></li>
+                                                <li>Avenida Francisco Ayala<br>18014 Granada, España</li>
+                                        </ul>
+                                </div>
+                        </div>
+                        <div class="row">
+                                <div class="col-md-12 fh5co-copyright text-center">
+                                        <p><small>&copy; 2025 López Espadafor & Asociados. Todos los derechos reservados.</small></p>
+                                </div>
+                        </div>
+                </div>
+        </footer>
+
+        </div>
+        <!-- END fh5co-wrap -->
+
+        <!-- jQuery -->
+        <script src="js/jquery.min.js"></script>
+        <!-- jQuery Easing -->
+        <script src="js/jquery.easing.1.3.js"></script>
+        <!-- Bootstrap -->
+        <script src="js/bootstrap.min.js"></script>
+        <!-- Waypoints -->
+        <script src="js/jquery.waypoints.min.js"></script>
+        <!-- Stellar Parallax -->
+        <script src="js/jquery.stellar.min.js"></script>
+        <!-- Main JS -->
+        <script src="js/main.js"></script>
+        <!-- Global site behavior: mobile nav, language selector, i18n -->
+        <script src="js/site.js"></script>
+
+        <!-- Glossary Interactive JavaScript -->
+        <script>
+        document.addEventListener('DOMContentLoaded', function() {
+                // Accordion functionality for glossary terms
+                const termHeaders = document.querySelectorAll('.glossary-term-header');
+                
+                termHeaders.forEach(header => {
+                        header.addEventListener('click', function() {
+                                const content = this.nextElementSibling;
+                                const isActive = this.classList.contains('active');
+                                
+                                // Close all other terms
+                                document.querySelectorAll('.glossary-term-header.active').forEach(activeHeader => {
+                                        if (activeHeader !== this) {
+                                                activeHeader.classList.remove('active');
+                                                activeHeader.nextElementSibling.classList.remove('active');
+                                        }
+                                });
+                                
+                                // Toggle current term
+                                if (isActive) {
+                                        this.classList.remove('active');
+                                        content.classList.remove('active');
+                                } else {
+                                        this.classList.add('active');
+                                        content.classList.add('active');
+                                }
+                        });
+                });
+
+                // Search functionality
+                const searchInput = document.getElementById('searchGlossary');
+                const glossaryTerms = document.querySelectorAll('.glossary-term');
+                const letterSections = document.querySelectorAll('.glossary-letter-section');
+
+                searchInput.addEventListener('input', function() {
+                        const searchTerm = this.value.toLowerCase().trim();
+                        
+                        if (searchTerm === '') {
+                                // Show all terms and sections
+                                glossaryTerms.forEach(term => {
+                                        term.style.display = 'block';
+                                });
+                                letterSections.forEach(section => {
+                                        section.style.display = 'block';
+                                });
+                                return;
+                        }
+
+                        // Filter terms
+                        letterSections.forEach(section => {
+                                let hasVisibleTerms = false;
+                                const terms = section.querySelectorAll('.glossary-term');
+                                
+                                terms.forEach(term => {
+                                        const termName = term.querySelector('.glossary-term-name').textContent.toLowerCase();
+                                        const termDefinition = term.querySelector('.glossary-term-definition').textContent.toLowerCase();
+                                        
+                                        if (termName.includes(searchTerm) || termDefinition.includes(searchTerm)) {
+                                                term.style.display = 'block';
+                                                hasVisibleTerms = true;
+                                                
+                                                // Optionally expand matching terms
+                                                if (!term.querySelector('.glossary-term-header').classList.contains('active')) {
+                                                        term.querySelector('.glossary-term-header').click();
+                                                }
+                                        } else {
+                                                term.style.display = 'none';
+                                        }
+                                });
+                                
+                                // Show/hide section based on whether it has visible terms
+                                section.style.display = hasVisibleTerms ? 'block' : 'none';
+                        });
+                });
+
+                // Smooth scroll for alphabet navigation
+                document.querySelectorAll('.alphabet-nav a').forEach(link => {
+                        link.addEventListener('click', function(e) {
+                                e.preventDefault();
+                                const targetId = this.getAttribute('href');
+                                const targetElement = document.querySelector(targetId);
+                                
+                                if (targetElement) {
+                                        const headerOffset = 100;
+                                        const elementPosition = targetElement.getBoundingClientRect().top;
+                                        const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+
+                                        window.scrollTo({
+                                                top: offsetPosition,
+                                                behavior: 'smooth'
+                                        });
+                                }
+                        });
+                });
+        });
+        </script>
+
+        </body>
+</html>
